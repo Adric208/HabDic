@@ -1,0 +1,66 @@
+[
+    {
+        "id_estudiante":1,
+        "carrera":"Ingenieria Industrial",
+        "materia":"Algoritmos",
+        "semestre":1,
+        "ano":2024,
+        "calificacion":1.1
+    },
+    {
+        "id_estudiante":2,
+        "carrera":"Ingenieria Civil",
+        "materia":"Programacion",
+        "semestre":1,
+        "ano":2024,
+        "calificacion":8.9
+    },
+    {
+        "id_estudiante":3,
+        "carrera":"Ingenieria Civil",
+        "materia":"Estadistica",
+        "semestre":2,
+        "ano":2023,
+        "calificacion":6.1
+    },
+    {
+        "id_estudiante":4,
+        "carrera":"Ingenieria Civil",
+        "materia":"Fisica",
+        "semestre":7,
+        "ano":2022,
+        "calificacion":9.4
+    },
+    {
+        "id_estudiante":5,
+        "carrera":"Ingenieria Civil",
+        "materia":"Fisica",
+        "semestre":7,
+        "ano":2022,
+        "calificacion":7.3
+    },
+    {
+        "id_estudiante":6,
+        "carrera":"Ingenieria Mecanica",
+        "materia":"Calculo",
+        "semestre":4,
+        "ano":2024,
+        "calificacion":7.4
+    },
+    {
+        "id_estudiante":7,
+        "carrera":"Ingenieria Industrial",
+        "materia":"Fisica",
+        "semestre":8,
+        "ano":2023,
+        "calificacion":6.1
+    },
+    {
+        "id_estudiante":8,
+        "carrera":"Ingenieria Civil",
+        "materia":"Calculo",
+        "semestre":8,
+        "ano":2022,
+        "calificacion":3.3
+    }
+]
